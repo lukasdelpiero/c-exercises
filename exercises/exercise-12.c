@@ -1,4 +1,4 @@
-// SAcademic Performance Index (API)
+// Academic Performance Index (API)
 //
 // Develop a program in the C programming language using a definite loop to calculate a student's Academic Performance Index (API).
 //
